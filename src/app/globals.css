@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f3f7f3;
+  --foreground: #18221b;
+  --card: #ffffff;
+  --line: #cfdad1;
+  --muted: #55635a;
+  --accent: #23713f;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-line: var(--line);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #101612;
+    --foreground: #e8efe9;
+    --card: #1a231d;
+    --line: #334138;
+    --muted: #a2b0a6;
+    --accent: #7fce98;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family:
+    system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic",
+    "Noto Sans KR", sans-serif;
+  word-break: keep-all;
+}
